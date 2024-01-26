@@ -1,3 +1,5 @@
 # kaz memo
 
-# [技術リンク集](./techlink)
+##  リンク集
+
+- [技術リンク集](./techlink)
